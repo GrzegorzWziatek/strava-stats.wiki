@@ -1,7 +1,7 @@
 ## How to use this app
 
 
-* create strava application as in guide: [https://developers.strava.com/docs/getting-started/#account](https://developers.strava.com/docs/getting-started/#account)
+* create strava application as in guide: [https://developers.strava.com/docs/getting-started/#account](https://developers.strava.com/docs/getting-started/#account). Follow B section only.
 * set authorization callback domain to:`localhost`
 
 ### Method one (download executable)
